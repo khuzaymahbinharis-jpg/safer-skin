@@ -41,9 +41,12 @@ build/
 tmp/
 temp/
 
-# Large binaries (upload via release or external link)
+# Large binaries (block by default; allow finalized materials in designated folders)
 *.pdf
+!paper/*.pdf
+!presentation/*.pdf
 *.pptx
+!presentation/*.pptx
 *.ppt
 *.zip
 *.tar.gz

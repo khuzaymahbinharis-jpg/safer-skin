@@ -1,7 +1,8 @@
 # Presentation
 
-This directory will contain slide decks for SAFER-Skin talks and challenge presentations.
+Slide decks for SAFER-Skin talks and INDICIUM showcase presentations.
 
-**Status:** Not yet uploaded.
-
-Accepted formats: PDF (preferred for archiving) or source files (e.g., `.pptx`) as appropriate.
+| File | Description |
+| ---- | ----------- |
+| [`SAFER-Skin_Presentation.pptx`](SAFER-Skin_Presentation.pptx) | Editable slide deck |
+| [`SAFER-Skin_Presentation_PDF.pdf`](SAFER-Skin_Presentation_PDF.pdf) | Archived PDF export |

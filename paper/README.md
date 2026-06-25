@@ -1,9 +1,9 @@
 # Paper
 
-This directory will contain the final SAFER-Skin paper PDF.
+Conference manuscript for SAFER-Skin.
 
-**Status:** Not yet uploaded. The manuscript is in preparation.
+| File | Description |
+| ---- | ----------- |
+| [`SAFER-Skin_Manuscript.pdf`](SAFER-Skin_Manuscript.pdf) | Conference manuscript (2026 INDICIUM) |
 
-When available, the file will be named descriptively (e.g., `SAFER-Skin_paper_2026.pdf`).
-
-Do not commit draft versions with unpublished results until ready for public release.
+**Note:** This is a proposed framework manuscript. It does not claim clinical validation or completed empirical benchmarking.

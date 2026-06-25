@@ -1,9 +1,10 @@
 # Figures
 
-This directory will contain figures for the paper, poster, and presentation.
+Framework and audit-engine figures for the paper, poster, and presentation.
 
-**Status:** Not yet uploaded.
+| File | Description |
+| ---- | ----------- |
+| [`Figure1_Framework.png`](Figure1_Framework.png) | High-level SAFER-Skin framework overview |
+| [`Figure2_AuditEngine.png`](Figure2_AuditEngine.png) | Audit engine and scoring workflow |
 
-Include source files (e.g., `.svg`, `.png`) and a brief naming convention in commit messages when added.
-
-No real patient images or protected medical data should be placed here.
+No real patient images or protected medical data are included.

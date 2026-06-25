@@ -1,5 +1,7 @@
 # Poster
 
-This directory will contain the conference poster PDF for SAFER-Skin (e.g., INDICIUM / National Inter-University Big Data Challenge).
+Conference poster for SAFER-Skin (2026 INDICIUM / National Inter-University Big Data Challenge).
 
-**Status:** Not yet uploaded.
+| File | Description |
+| ---- | ----------- |
+| [`SAFER-Skin_poster.png`](SAFER-Skin_poster.png) | Conference poster |
