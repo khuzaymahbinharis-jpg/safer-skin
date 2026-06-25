@@ -1,0 +1,49 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (do not commit raw medical images or protected data)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.jsonl
+
+# Secrets and local config
+.env
+.env.*
+*.key
+credentials.json
+
+# Build and temp
+dist/
+build/
+*.log
+tmp/
+temp/
+
+# Large binaries (upload via release or external link)
+*.pdf
+*.pptx
+*.ppt
+*.zip
+*.tar.gz
