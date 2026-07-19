@@ -26,7 +26,7 @@ SAFER-Skin (**S**afety **A**udit **F**ramework for g**E**neral-purpose dermatolo
 
 Public datasets are proposed to supply dermatology images suitable for consumer-style queries. **No raw images or protected data are stored in this repository.**
 
-### DDI (Dermatology Dataset Interface)
+### DDI (Diverse Dermatology Images)
 
 - Public dermatology image collection used in prior ML research
 - Proposed use: Source images for neutral and safety-oriented prompts

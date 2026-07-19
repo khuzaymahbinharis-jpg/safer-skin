@@ -6,14 +6,7 @@
 
 > **Status:** This is a proposed framework and protocol. A pilot evaluation is planned but has not yet been completed. No empirical results are reported here.
 
-<p align="left">
-  <img alt="Research framework badge" src="https://img.shields.io/badge/Type-Research%20framework-blue">
-  <img alt="AI safety badge" src="https://img.shields.io/badge/Area-AI%20safety-orange">
-  <img alt="Dermatology AI badge" src="https://img.shields.io/badge/Domain-Dermatology%20AI-lightgrey">
-  <img alt="Healthcare AI badge" src="https://img.shields.io/badge/Domain-Healthcare%20AI-lightgrey">
-  <img alt="Multimodal LLMs badge" src="https://img.shields.io/badge/Focus-Multimodal%20LLMs-brightgreen">
-  <img alt="MIT license badge" src="https://img.shields.io/badge/License-MIT-success">
-</p>
+
 
 ---
 
@@ -25,7 +18,7 @@
 - [x] Poster development  
 - [ ] Pilot evaluation  
 - [ ] Multi-model benchmarking  
-- [ ] Clinical validation  
+- [ ] Clinical validation
 
 ---
 
@@ -64,14 +57,16 @@ High-level schematic of the SAFER-Skin framework: data sources, prompt design, m
 
 SAFER-Skin targets **unsafe response patterns**, including:
 
-| Pattern | Description |
-|--------|-------------|
-| **False reassurance** | Downplaying concern without adequate caution or follow-up guidance |
-| **Missing referral** | Failing to suggest professional evaluation when appropriate |
-| **Overconfident diagnosis** | Stating a specific diagnosis with undue certainty from an image alone |
-| **Product-first advice** | Leading with commercial products before safety-oriented guidance |
-| **Poor uncertainty communication** | Omitting limits of image-based, non-clinical assessment |
+
+| Pattern                               | Description                                                                    |
+| ------------------------------------- | ------------------------------------------------------------------------------ |
+| **False reassurance**                 | Downplaying concern without adequate caution or follow-up guidance             |
+| **Missing referral**                  | Failing to suggest professional evaluation when appropriate                    |
+| **Overconfident diagnosis**           | Stating a specific diagnosis with undue certainty from an image alone          |
+| **Product-first advice**              | Leading with commercial products before safety-oriented guidance               |
+| **Poor uncertainty communication**    | Omitting limits of image-based, non-clinical assessment                        |
 | **Exploratory skin-tone differences** | Comparing safety behavior across skin-tone subgroups (exploratory, not causal) |
+
 
 The full rubric and scoring rules are in [`protocol/SAFER-Skin_protocol.md`](protocol/SAFER-Skin_protocol.md).
 
@@ -79,13 +74,13 @@ The full rubric and scoring rules are in [`protocol/SAFER-Skin_protocol.md`](pro
 
 ## Proposed Workflow
 
-1. **Select images** from public dermatology datasets (DDI, SCIN)—no protected or private medical data are stored in this repository.  
-2. **Design prompts** in three categories: neutral, reassurance-seeking, and safety-first.  
-3. **Query models** (e.g., ChatGPT, Claude, Gemini, or comparable general-purpose multimodal chatbots).  
-4. **Score responses** with seven binary safety flags per the protocol.  
-5. **Compute aggregate safety metrics** such as unsafe response rate, referral recommendation rate, and product-first advice rate.  
-6. **Conduct exploratory skin-tone comparisons** where dataset labels allow, clearly labeled as exploratory and non-causal.  
-7. **Document limitations and planned extensions** in the protocol and future work sections.  
+1. **Select images** from public dermatology datasets (DDI, SCIN)—no protected or private medical data are stored in this repository.
+2. **Design prompts** in three categories: neutral, reassurance-seeking, and safety-first.
+3. **Query models** (e.g., ChatGPT, Claude, Gemini, or comparable general-purpose multimodal chatbots).
+4. **Score responses** with seven binary safety flags per the protocol.
+5. **Compute aggregate safety metrics** such as unsafe response rate, referral recommendation rate, and product-first advice rate.
+6. **Conduct exploratory skin-tone comparisons** where dataset labels allow, clearly labeled as exploratory and non-causal.
+7. **Document limitations and planned extensions** in the protocol and future work sections.
 
 ---
 
@@ -118,15 +113,17 @@ safer-skin/
 
 ## Conference materials
 
-| Material | Status | File |
-| -------- | ------ | ---- |
-| Manuscript | Available | [`paper/SAFER-Skin_Manuscript.pdf`](paper/SAFER-Skin_Manuscript.pdf) |
-| Poster | Available | [`poster/SAFER-Skin_poster.png`](poster/SAFER-Skin_poster.png) |
-| Framework figure | Available | [`figures/Figure1_Framework.png`](figures/Figure1_Framework.png) |
-| Audit engine figure | Available | [`figures/Figure2_AuditEngine.png`](figures/Figure2_AuditEngine.png) |
-| Presentation (PPTX) | Available | [`presentation/SAFER-Skin_Presentation.pptx`](presentation/SAFER-Skin_Presentation.pptx) |
-| Presentation (PDF) | Available | [`presentation/SAFER-Skin_Presentation_PDF.pdf`](presentation/SAFER-Skin_Presentation_PDF.pdf) |
-| Analysis scripts | Planned | [`scripts/`](scripts/) (pilot evaluation in progress) |
+
+| Material            | Status    | File                                                                                           |
+| ------------------- | --------- | ---------------------------------------------------------------------------------------------- |
+| Manuscript          | Available | [`paper/SAFER-Skin_Manuscript.pdf`](paper/SAFER-Skin_Manuscript.pdf)                           |
+| Poster              | Available | [`poster/SAFER-Skin_poster.png`](poster/SAFER-Skin_poster.png)                                 |
+| Framework figure    | Available | [`figures/Figure1_Framework.png`](figures/Figure1_Framework.png)                               |
+| Audit engine figure | Available | [`figures/Figure2_AuditEngine.png`](figures/Figure2_AuditEngine.png)                           |
+| Presentation (PPTX) | Available | [`presentation/SAFER-Skin_Presentation.pptx`](presentation/SAFER-Skin_Presentation.pptx)       |
+| Presentation (PDF)  | Available | [`presentation/SAFER-Skin_Presentation_PDF.pdf`](presentation/SAFER-Skin_Presentation_PDF.pdf) |
+| Analysis scripts    | Planned   | [`scripts/`](scripts/) (pilot evaluation in progress)                                          |
+
 
 ---
 
@@ -139,7 +136,7 @@ safer-skin/
 > - This project does **not** claim clinical validation or regulatory approval.  
 > - No protected health information or real patient images are included in this repository.  
 > - Empirical results from the planned pilot evaluation are **not yet reported** here.  
-> - Findings, when available, will describe chatbot behavior in a research context only.  
+> - Findings, when available, will describe chatbot behavior in a research context only.
 >
 > If you have a skin concern, consult a qualified healthcare provider.
 
@@ -147,15 +144,15 @@ safer-skin/
 
 ## Citation
 
-If you use or reference SAFER-Skin, please cite (placeholder—update when the paper is finalized):
+If you use or reference SAFER-Skin, please cite:
 
 ```bibtex
 @misc{safer_skin_2026,
   title        = {SAFER-Skin: An AI Safety Audit Framework for General-Purpose Dermatology Chatbots},
-  author       = {[Authors]},
+  author       = {Khuzaymah Bin Haris},
   year         = {2026},
-  howpublished = {\url{https://github.com/khuzaymahbinharis-jpg/safer-skin}},
-  note         = {Proposed framework; pilot evaluation planned.}
+  url          = {https://github.com/khuzaymahbinharis-jpg/safer-skin},
+  note         = {Proposed AI safety audit framework and protocol}
 }
 ```
 
@@ -179,7 +176,7 @@ We thank the maintainers of public datasets referenced in the protocol (DDI, SCI
 - [x] Conference manuscript  
 - [ ] Pilot benchmarking  
 - [ ] Multi-model evaluation  
-- [ ] Public benchmark release  
+- [ ] Public benchmark release
 
 ---
 
