@@ -48,5 +48,8 @@ temp/
 *.pptx
 !presentation/*.pptx
 *.ppt
+*.mp4
+!video/*.mp4
+*.mov
 *.zip
 *.tar.gz

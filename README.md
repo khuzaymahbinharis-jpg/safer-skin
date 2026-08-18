@@ -175,6 +175,7 @@ safer-skin/
 ├── poster/                   # Conference poster (PNG) — earlier presentation version
 ├── figures/                  # Figure 1, the framework workflow diagram
 ├── presentation/             # Slide deck (PPTX and PDF) — earlier presentation version
+├── video/                    # Recorded video presentation — earlier presentation version
 ├── protocol/
 │   └── SAFER-Skin_protocol.md
 ├── data/                     # Documentation only; no raw medical images
@@ -195,9 +196,10 @@ safer-skin/
 | Poster              | Earlier presentation version  | [`poster/SAFER-Skin_poster.png`](poster/SAFER-Skin_poster.png)                                 |
 | Presentation (PPTX) | Earlier presentation version  | [`presentation/SAFER-Skin_Presentation.pptx`](presentation/SAFER-Skin_Presentation.pptx)       |
 | Presentation (PDF)  | Earlier presentation version  | [`presentation/SAFER-Skin_Presentation_PDF.pdf`](presentation/SAFER-Skin_Presentation_PDF.pdf) |
+| Video presentation  | Earlier presentation version  | [`video/SAFER-Skin_Video_Presentation.mp4`](video/SAFER-Skin_Video_Presentation.mp4)           |
 | Analysis scripts    | Planned                       | [`scripts/`](scripts/)                                                                         |
 
-The poster and presentation were prepared as conference materials before the framework was finalized and are retained as historical artifacts, as presented. The poster remains consistent with the final framework, using the same three prompt conditions and the same seven binary safety features, and the deck is a title slide that makes no methodological claims. **The final manuscript and protocol are authoritative.**
+The poster, presentation, and video were prepared as conference materials before the framework was finalized and are retained as historical artifacts, as presented. The poster remains consistent with the final framework, using the same three prompt conditions and the same seven binary safety features, and the deck is a title slide that makes no methodological claims. **The final manuscript and protocol are authoritative.**
 
 An earlier "audit engine" figure that used an aggregate safety score and Low/Moderate/High Risk categories is **superseded** and has been moved to [`archive/`](archive/). Those concepts are not part of the final framework, which uses the native Table 1 rubric in the manuscript instead.
 
