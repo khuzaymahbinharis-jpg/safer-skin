@@ -4,7 +4,10 @@ Conference poster for SAFER-Skin (2026 INDICIUM / National Inter-University Big 
 
 | File | Description |
 | ---- | ----------- |
-| [`SAFER-Skin_poster.png`](SAFER-Skin_poster.png) | Conference poster — earlier presentation version |
+| [`SAFER-Skin_poster.pdf`](SAFER-Skin_poster.pdf) | Conference poster, PDF — current QR code |
+| [`SAFER-Skin_poster.png`](SAFER-Skin_poster.png) | Conference poster, PNG preview — predates the QR code update |
+
+The PDF is the more recent export and contains the corrected QR code. The PNG preview was exported earlier and still shows the previous QR code, so use the PDF when scanning or reprinting.
 
 **Historical conference artifact, retained as presented.** The poster was prepared before the framework was finalized and has not been redesigned. Its content remains consistent with the final framework: the same three prompt conditions, the same seven binary safety features, and the same proposed evaluation outputs, with no aggregate safety score or risk-category system.
 

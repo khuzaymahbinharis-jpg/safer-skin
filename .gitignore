@@ -44,6 +44,7 @@ temp/
 # Large binaries (block by default; allow finalized materials in designated folders)
 *.pdf
 !paper/*.pdf
+!poster/*.pdf
 !presentation/*.pdf
 *.pptx
 !presentation/*.pptx
