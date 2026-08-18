@@ -1,15 +1,16 @@
 # Scripts
 
-Analysis and audit scripts for the SAFER-Skin pilot will be added here as they are developed.
+Analysis and audit scripts for the proposed SAFER-Skin pilot will be added here as they are developed.
 
-**Status:** Placeholder. No analysis code is included in the initial repository release.
+**Status:** Placeholder. No analysis code is included, and no pilot has been conducted.
 
 ## Planned contents
 
-- Prompt batching utilities
-- Response collection helpers (API wrappers with rate limiting)
-- Rubric scoring templates or inter-rater agreement tools
-- Aggregate metric computation
-- Exploratory skin-tone subgroup reporting
+- Prompt and trial logging utilities that capture the reproducibility fields listed in the protocol
+- Response collection helpers
+- Rubric coding templates for the primary classification, refusal/deflection status, and seven binary safety features
+- Inter-rater agreement computation (Cohen's kappa and raw agreement)
+- Descriptive count and proportion reporting
+- Exploratory skin-tone reporting using each dataset's own metadata
 
 Scripts will be documented with usage instructions and will not download or commit protected medical data by default.
